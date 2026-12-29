@@ -84,4 +84,4 @@ def test_cart_page_shows_added_item(page: Page) -> None:
     inventory.open_cart()
 
     expect(page).to_have_url("https://www.saucedemo.com/cart.html")
-    expect(page.locator('[data-test="inventory-item-name"]')).to_have_text("Sauce Labs Backpack")
+    expect(page.locator('[data-test="cart-list"] [data-test="inventory-item-name"]')).to_have_text("Sauce Labs Backpack")
